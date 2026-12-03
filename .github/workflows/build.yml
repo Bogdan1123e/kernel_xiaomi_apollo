@@ -1,1 +1,19 @@
 
+name: Build Kernel
+
+on:
+  workflow_dispatch:
+
+jobs:
+  build:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Build Kernel
+        uses: dabao1955/kernel_build_action@main
+        with:
+          kernel-url: https://github.com/Bogdan1123e/kernel_xiaomi_apollo
+          kernel-branch: 16
+          config: alioth_defconfig
+          arch: arm64
+          android-version: 16
+          anykernel3: true
