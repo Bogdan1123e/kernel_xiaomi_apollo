@@ -17,6 +17,7 @@ jobs:
 
       - name: Build Kernel
         uses: dabao1955/kernel_build_action@v1.10.4
+        merge-configs: '["arch/arm64/configs/vendor/xiaomi/apollo.config"]'
         with:
           kernel-url: ./kernel_source/   # <--- Указываем локальный путь
           config: apollo_defconfig
