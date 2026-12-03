@@ -13,14 +13,14 @@ jobs:
           repository: Bogdan1123e/kernel_xiaomi_apollo
           ref: 16
           path: kernel_source
-          submodules: false   # <--- Ключевой момент
+          submodules: false
 
       - name: Build Kernel
         uses: dabao1955/kernel_build_action@v1.10.4
-        merge-configs: '["arch/arm64/configs/vendor/xiaomi/apollo.config"]'
         with:
-          kernel-url: ./kernel_source/   # <--- Указываем локальный путь
-          config: apollo_defconfig
+          kernel-url: ./kernel_source/
+          config: alioth_defconfig
           arch: arm64
           android-version: 16
           anykernel3: true
+          merge-configs: '["arch/arm64/configs/vendor/xiaomi/apollo.config"]'
