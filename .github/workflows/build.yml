@@ -16,7 +16,7 @@ jobs:
           submodules: false   # <--- Ключевой момент
 
       - name: Build Kernel
-        uses: dabao1955/kernel_build_action@main
+        uses: dabao1955/kernel_build_action@v1.10.4
         with:
           kernel-url: ./kernel_source/   # <--- Указываем локальный путь
           config: alioth_defconfig
