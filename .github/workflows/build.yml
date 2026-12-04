@@ -24,3 +24,4 @@ jobs:
           android-version: 16
           anykernel3: true
           merge-configs: '["arch/arm64/configs/vendor/xiaomi/apollo.config"]'
+          python-27: true   # <--- ДОБАВЛЕНА ЭТА СТРОКА
